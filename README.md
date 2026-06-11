@@ -1,2 +1,23 @@
-# DL-2
-Part 2 of Deep Learning, Deep Learning implementations using PyTorch, including ANN, CNN, RNN, model training, evaluation, and hands-on projects for AI/ML learning and experimentation.
+# DL-2 🚀
+
+A Deep Learning repository built using PyTorch for learning and implementing core AI concepts.
+
+## Topics Covered
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN)
+- Recurrent Neural Networks (RNN)
+- Model Training & Evaluation
+- Deep Learning Projects
+
+## Tech Stack
+- Python
+- PyTorch
+- NumPy
+- Pandas
+- Matplotlib
+
+## Purpose
+This repository contains my Deep Learning learning journey, experiments, implementations, and projects while exploring AI/ML concepts from fundamentals to advanced topics.
+
+---
+⭐ Continuous Learning | Building | Experimenting
